@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2026/12/20 22:54:09.000.813,=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/12/20 23:06:06.000.548,C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\Administrator\Documents\My_Projects\Leafpad-Delphi\Unit1.pas</Transaction>
+    <Transaction>2026/12/20 23:06:06.000.548,C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Unit1.fmx=C:\Users\Administrator\Documents\My_Projects\Leafpad-Delphi\Unit1.fmx</Transaction>
+    <Transaction>2026/12/20 23:06:11.000.830,C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\Administrator\Documents\My_Projects\Leafpad-Delphi\Project1.dproj</Transaction>
+    <Transaction>2026/12/20 23:06:17.000.194,C:\Users\Administrator\Documents\My_Projects\Leafpad-Delphi\Project1.dproj=C:\Users\Administrator\Documents\My_Projects\Leafpad-Delphi\leafpad.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
